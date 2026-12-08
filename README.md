@@ -1,6 +1,6 @@
-# ENG1005 Study Guide
+# Math Study Guide
 
-Unofficial student notes for ENG1005, built with [Astro Starlight](https://starlight.astro.build).
+Unofficial student notes, built with [Astro Starlight](https://starlight.astro.build).
 Not affiliated with or endorsed by Monash University.
 
 ## Run it locally

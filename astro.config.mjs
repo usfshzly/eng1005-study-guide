@@ -19,9 +19,9 @@ const weeks = [
 	{ n: 7, topic: 'Integration techniques and hyperbolic functions' },
 ];
 
-// GitHub Pages address: https://strngebby.github.io/eng1005-study-guide/
-const SITE = 'https://strngebby.github.io';
-const BASE = '/eng1005-study-guide';
+// GitHub Pages address: https://usfshzly.github.io/math-study-guide/
+const SITE = 'https://usfshzly.github.io';
+const BASE = '/math-study-guide';
 
 export default defineConfig({
 	site: SITE,
@@ -31,8 +31,8 @@ export default defineConfig({
 	markdown: { processor: satteri({ hastPlugins: [cardsPlugin()], features: { smartPunctuation: false } }) },
 	integrations: [
 		starlight({
-			title: 'ENG1005 Study Guide',
-			description: 'Unofficial student notes for ENG1005.',
+			title: 'Math Study Guide',
+			description: 'Unofficial student notes.',
 			credits: false,
 			pagination: true,
 			customCss: ['./src/styles/theme.css', './src/styles/print.css'],
